@@ -1,9 +1,11 @@
+"use client";
+
 import { useEffect } from "react";
 
 const TARGETS =
   ".section-heading, .about-card, .skill-card, .project-card, .service-card, .contact-item, .contact-box";
 
-export default function useScrollReveal() {
+export default function ScrollReveal() {
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -24,4 +26,6 @@ export default function useScrollReveal() {
 
     return () => observer.disconnect();
   }, []);
+
+  return null;
 }
