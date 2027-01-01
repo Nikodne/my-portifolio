@@ -39,7 +39,7 @@ export default function Footer() {
             <i className="bi bi-envelope"></i>
           </a>
         </div>
-        <p className="copyright">&copy; 2026 Nikodimos Getabalew. All Rights Reserved.</p>
+        <p className="copyright">&copy; 2027 Nikodimos Getabalew. All Rights Reserved.</p>
       </div>
     </footer>
   );
